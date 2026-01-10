@@ -2,7 +2,7 @@
 
 Небольшой учебный чат с веб‑клиентом на Angular и сервером Socket.IO на CoffeeScript. Проект состоит из двух частей:
 
-- `chat-app` — фронтенд (Angular 17).
+- `chat-app` — фронтенд (Angular 8).
 - `socket` — сервер сообщений (Socket.IO, CoffeeScript).
 
 ## Быстрый старт
@@ -12,6 +12,12 @@
 - Node.js 18+ (рекомендуется) и npm.
 
 ### Установка зависимостей
+
+Установите зависимости в корне проекта, чтобы были доступны вспомогательные скрипты:
+
+```bash
+npm install
+```
 
 ```bash
 npm run dep
@@ -36,7 +42,7 @@ npm run app:start
 
 - `npm run dep` — установка зависимостей в `socket` и `chat-app`.
 - `npm run socket` — старт сервера Socket.IO (`socket/server.coffee`).
-- `npm run chat-app` — старт Angular‑клиента (порт 8080).
+- `npm run chat-app` — старт Angular‑клиента (порт 8080, с автооткрытием браузера).
 - `npm run app:start` — параллельный запуск сервера и клиента.
 
 ## Архитектура и структура
